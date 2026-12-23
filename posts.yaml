@@ -1,0 +1,13 @@
+posts:
+  - id: python_tips
+    tag: "Python Automation"
+    handle: "@carousel.gen"
+    slides:
+      - title: "Python Automation"
+        body: "Instagram posts generate karo minutes mein, bina manual design ke."
+      - title: "Fixed Template"
+        body: "Design ek baar fix, sirf content badlo."
+      - title: "Auto Fit"
+        body: "Lamba content? Font size apne aap adjust ho jata hai, overflow nahi hota."
+      - title: "Carousel Ready"
+        body: "Multi-slide carousel ek command se generate."
